@@ -46,7 +46,7 @@
     "qs": ">=6.15.2",
     "joi": ">=17.13.4",
     "proxy-addr": ">=2.0.8",
-    "minimatch": ">=11.0.1"
+    "minimatch": ">=11.0.8"
   },
   "devDependencies": {
     "@aws-sdk/client-secrets-manager": "^3.1164.0",
