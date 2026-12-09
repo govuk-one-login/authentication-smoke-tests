@@ -180,7 +180,7 @@ Mappings:
       StartSignInCanaryAfterCreation: true
       StartCraCanaryAfterCreation: true
       StartIPVCanaryAfterCreation: true
-      StartPasskeyCanaryAfterCreation: false
+      StartPasskeyCanaryAfterCreation: true
       IsPagerDutyEnabled: "Yes"
 
 Globals:
