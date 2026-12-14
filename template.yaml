@@ -139,7 +139,7 @@ Mappings:
       MetricAlarmsEnabled: "Yes"
       HeartbeatPingEnabled: "Yes"
       ArtifactSourceBucket: smoke-test-pipeline-artifactpromotionbucket-em4xyoxb51ns
-      IsSplunkEnabled: "Yes"
+      IsSplunkEnabled: "No"
       BackendAccountID: "758531536632"
       experianAccountID: "891377189576"
       SmokeTestCronExpression: "cron(0/3 8-17 ? * MON-FRI *)"
@@ -156,7 +156,7 @@ Mappings:
       MetricAlarmsEnabled: "Yes"
       HeartbeatPingEnabled: "Yes"
       ArtifactSourceBucket: smoke-test-pipeline-artifactpromotionbucket-ddqtd5mulfgn
-      IsSplunkEnabled: "Yes"
+      IsSplunkEnabled: "No"
       BackendAccountID: "761723964695"
       experianAccountID: "211125427676"
       SmokeTestCronExpression: "cron(0/3 8-17 ? * MON-FRI *)"
@@ -173,7 +173,7 @@ Mappings:
       MetricAlarmsEnabled: "Yes"
       HeartbeatPingEnabled: "Yes"
       ArtifactSourceBucket: smoke-test-pipeline-artifactpromotionbucket-ddqtd5mulfgn
-      IsSplunkEnabled: "Yes"
+      IsSplunkEnabled: "No"
       BackendAccountID: "172348255554"
       experianAccountID: "637423504848"
       SmokeTestCronExpression: "cron(0/01 * * * ? *)"
